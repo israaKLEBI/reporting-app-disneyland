@@ -1,0 +1,50 @@
+{
+  "2025-10-13": {
+    "park_name": "Disneyland Paris - Jour de semaine",
+    "kpis": {
+      "current_visitors": 45200,
+      "daily_revenue_usd": 1560000,
+      "revenue_target_usd": 1800000,
+      "average_wait_time_minutes": 35
+    },
+    "attractions_summary": [
+      {"name": "Space Mountain", "status": "UP", "wait_time_minutes": 55, "availability_rate": 0.95},
+      {"name": "Pirates des Caraïbes", "status": "DOWN", "wait_time_minutes": 0, "availability_rate": 0.88},
+      {"name": "Phantom Manor", "status": "UP", "wait_time_minutes": 20, "availability_rate": 0.99},
+      {"name": "Big Thunder Mountain", "status": "UP", "wait_time_minutes": 70, "availability_rate": 0.92},
+      {"name": "It's a Small World", "status": "UP", "wait_time_minutes": 10, "availability_rate": 0.99}
+    ]
+  },
+  "2025-10-18": {
+    "park_name": "Disneyland Paris - **Samedi (Forte Affluence)**",
+    "kpis": {
+      "current_visitors": 65500,
+      "daily_revenue_usd": 2500000,
+      "revenue_target_usd": 1800000,
+      "average_wait_time_minutes": 60
+    },
+    "attractions_summary": [
+      {"name": "Space Mountain", "status": "UP", "wait_time_minutes": 85, "availability_rate": 0.98},
+      {"name": "Pirates des Caraïbes", "status": "UP", "wait_time_minutes": 35, "availability_rate": 0.99},
+      {"name": "Phantom Manor", "status": "UP", "wait_time_minutes": 40, "availability_rate": 0.95},
+      {"name": "Big Thunder Mountain", "status": "UP", "wait_time_minutes": 95, "availability_rate": 0.90},
+      {"name": "It's a Small World", "status": "UP", "wait_time_minutes": 20, "availability_rate": 0.99}
+    ]
+  },
+  "2025-12-25": {
+    "park_name": "Disneyland Paris - **Noël (Panne Majeure)**",
+    "kpis": {
+      "current_visitors": 40000,
+      "daily_revenue_usd": 1200000,
+      "revenue_target_usd": 1800000,
+      "average_wait_time_minutes": 20
+    },
+    "attractions_summary": [
+      {"name": "Space Mountain", "status": "DOWN", "wait_time_minutes": 0, "availability_rate": 0.15},
+      {"name": "Pirates des Caraïbes", "status": "UP", "wait_time_minutes": 15, "availability_rate": 0.99},
+      {"name": "Phantom Manor", "status": "UP", "wait_time_minutes": 10, "availability_rate": 0.99},
+      {"name": "Big Thunder Mountain", "status": "DOWN", "wait_time_minutes": 0, "availability_rate": 0.25},
+      {"name": "It's a Small World", "status": "UP", "wait_time_minutes": 5, "availability_rate": 0.99}
+    ]
+  }
+}
